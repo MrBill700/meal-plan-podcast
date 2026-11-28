@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-W48",
+    "week_of": "November 28, 2026",
+    "title": "Week of November 28, 2026",
+    "pub_date": "Sat, 28 Nov 2026 14:00:00 +0000",
+    "description": "BENDY: Good morning, and welcome back to Family Dinner Plan, where we figure out the week before the week figures out us.\nBUB: Six dinners, one takeout night, zero panic at five o'clock.\nBENDY: Let's walk it. Sunday, Traeger BBQ Chicken Skewer Salad with Roasted Delicata Squash.\nBUB: Kids see skewers, kids are in. Squash rings on the side are an easy yes.\nBENDY: Monday, Slow Cooker Creamy Sesame Chicken over Cauliflower Rice.\nBUB: Creamy sauce, mild. Rice on the side for anyone who wants it plain.\nBENDY: Tuesday, 20 Minute Cashew Chicken Lettuce Wraps.\nBUB: Twenty minutes is real. Nuts on the side so each plate controls its own crunch.\nBENDY: Wednesday, Slow Cooker Beef Barbacoa Bowls with Roasted Butternut Squash.\nBUB: That one smells like Sunday at three in the afternoon, and I mean that as a compliment.\nBENDY: Thursday, Leftover Barbacoa Stuffed Sweet Potatoes with Avocado.\nBUB: Leftovers wearing a costume. Kids never notice.\nBENDY: Friday, One Pan Lemon Chicken with White Beans and Broccoli.\nBUB: Broccoli they'll eat. Beans are the wild card.\nBENDY: Saturday, takeout. Nobody cooks, everybody's happy.\nBUB: Now the shape of the week.\nBENDY: Wednesday's barbacoa is the big cook-once, eat-twice move. It fills Thursday's sweet potatoes, so Wednesday does double duty.\nBENDY: Two hands-off nights, Monday and Wednesday, both slow cooker. Two quick nights, Tuesday and Friday. Sunday is the Traeger, and that's the fun one.\nBUB: Shopping overlaps? \nBENDY: Yes. Butternut squash shows up Wednesday, sweet potatoes Thursday, broccoli Friday. All three are hitting their stride right now, so they're sweet, not watery.\nBUB: And what do we do today?\nBENDY: Move Sunday's chicken and Monday's chicken to the fridge today. Fridge thawing takes about a full day.\nBUB: That's it? \nBENDY: That's it. Tuesday through Friday meats can wait. Move each one the day before you cook it. That's ground, stew meat, and poultry, one to two days once thawed. Whole cuts get three to five.\nBUB: Don't leave anything on the counter. Fridge only.\nBENDY: Now the one thing that matters most this week. Sunday's skewers.\nBUB: Go.\nBENDY: Soak wooden skewers thirty minutes. Cut chicken into even one-and-a-half-inch cubes so they finish together. Set the Traeger to 375 and cook twelve to fifteen minutes, turning once at the halfway mark.\nBUB: Why cubed and not strips?\nBENDY: Surface area. More edges catch smoke and char, and the inside stays juicy.\nBUB: What goes wrong?\nBENDY: Skip the soak and the sticks scorch. Skip the even cut and you get dry ends and raw middles. Pull them at 165 in the thickest piece, no guessing.\nBUB: For the kids?\nBENDY: Slide the chicken off the stick onto the plate. Sauce on the side, mild. The delicata roasts at 425 for about twenty minutes, cut side down, until the edges go brown and it smells like caramel.\nBUB: That's a plate a kid builds themselves.\nBENDY: Which is the whole point. \nBUB: Rank this week's dinners once the week is done. Highs, lows, what repeats.\nBENDY: And then, Bub, tell them how.\nBUB: Just call your brother.",
+    "bytes": 1744813,
+    "duration": 218,
+    "meals": [
+      {
+        "day": "Sunday",
+        "name": "Traeger BBQ Chicken Skewer Salad with Roasted Delicata Squash"
+      },
+      {
+        "day": "Monday",
+        "name": "Slow Cooker Creamy Sesame Chicken over Cauliflower Rice"
+      },
+      {
+        "day": "Tuesday",
+        "name": "20 Minute Cashew Chicken Lettuce Wraps"
+      },
+      {
+        "day": "Wednesday",
+        "name": "Slow Cooker Beef Barbacoa Bowls with Roasted Butternut Squash"
+      },
+      {
+        "day": "Thursday",
+        "name": "Leftover Barbacoa Stuffed Sweet Potatoes with Avocado"
+      },
+      {
+        "day": "Friday",
+        "name": "One Pan Lemon Chicken with White Beans and Broccoli"
+      }
+    ]
+  },
+  {
     "id": "2026-W47",
     "week_of": "November 21, 2026",
     "title": "Week of November 21, 2026",
