@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-W49",
+    "week_of": "December 05, 2026",
+    "title": "Week of December 05, 2026",
+    "pub_date": "Sat, 05 Dec 2026 14:00:00 +0000",
+    "description": "BENDY: Good morning, and welcome back to Family Dinner Plan, where we map out the whole week before the week maps out us.\nBUB: Six dinners, one takeout night, and a grocery list that actually makes sense.\nBENDY: Sunday we're outside at the Traeger — Traeger Herby Turkey Burgers with Roasted Delicata Squash.\nBUB: Kids get a plain patty and a pile of squash coins, no sauce on either.\nBENDY: Monday, Creamy Dijon Chicken Skillet with Cauliflower Rice.\nBUB: They'll poke at the cauliflower rice, so serve it on the side and let the chicken do the talking.\nBENDY: Tuesday, Slow Cooker Beef and Root Veggie Stew.\nBUB: Big thumbs up. Carrots and parsnips cook down soft, and kids can skip the broth if they want.\nBENDY: Wednesday, One Pan Italian Sausage and Zucchini Skillet.\nBUB: Sausage can run spicy, so keep a few pieces set aside before the hot stuff goes in the pan.\nBENDY: Thursday, Leftover Beef Stew with Cabbage and Root Veggies.\nBUB: Same stew, new pot, and cabbage is cheap and in season right now.\nBENDY: Friday, Baked Beef Tacos with Lettuce Wraps.\nBUB: Lettuce wraps mean they can eat the filling with a fork and nobody fights about shells.\nBENDY: Then Saturday is takeout, because even the best week needs a night off.\nBUB: Now, how it all fits.\nBENDY: The stew is the workhorse. Tuesday makes it, Thursday eats it again with cabbage stirred in, so you're really only cooking five nights.\nBUB: Onions, garlic, and carrots show up in the skillet Monday, the stew Tuesday, and the sausage pan Wednesday, so buy those once and use them three times.\nBENDY: Monday and Wednesday are fast, twenty-five minutes at the stove. Tuesday is hands-off in the slow cooker. Friday is the only one that's really two steps, browning beef, then baking.\nBUB: And today, Saturday, is the day to get ahead.\nBENDY: Move the ground turkey to the fridge today. It cooks Sunday, and it takes a full day to thaw.\nBUB: Same for the chicken thighs, since Monday is right behind it.\nBENDY: The stew meat is for Tuesday, so it goes to the fridge tomorrow, Sunday, the day before it cooks.\nBUB: Sausage is Wednesday, so it moves Monday. Friday's ground beef moves Thursday. All fridge, never the counter.\nBENDY: The one thing I want you to nail this week is Monday's skillet.\nBUB: Tell them why.\nBENDY: You want the chicken thighs to hit the pan dry and get real color, three or four minutes a side over medium-high, until the edges go gold and release on their own.\nBUB: If they stick, they're not ready.\nBENDY: Then pull the chicken out, and build the dijon cream sauce in the same pan. Scrape up the brown bits — that's the whole flavor. If you crowd the pan instead of browning in batches, the chicken steams gray and the sauce tastes flat.\nBUB: And check the internal temp, 165 before it comes off.\nBENDY: For the kids, pull their chicken out before the sauce goes in, or thin a little cream with milk so the dijon isn't so sharp.\nBUB: A kid can stir the cream in at the end. That's a real job, and it's a safe one.\nBENDY: That's the week. Sunday through Friday, sorted.\nBUB: When the week is done, rank the dinners. Best to worst, no cheating.\nBENDY: That's how we decide what comes back.\nBUB: Just call your brother.",
+    "bytes": 1736872,
+    "duration": 217,
+    "meals": [
+      {
+        "day": "Sunday",
+        "name": "Traeger Herby Turkey Burgers with Roasted Delicata Squash"
+      },
+      {
+        "day": "Monday",
+        "name": "Creamy Dijon Chicken Skillet with Cauliflower Rice"
+      },
+      {
+        "day": "Tuesday",
+        "name": "Slow Cooker Beef and Root Veggie Stew"
+      },
+      {
+        "day": "Wednesday",
+        "name": "One Pan Italian Sausage and Zucchini Skillet"
+      },
+      {
+        "day": "Thursday",
+        "name": "Leftover Beef Stew with Cabbage and Root Veggies"
+      },
+      {
+        "day": "Friday",
+        "name": "Baked Beef Tacos with Lettuce Wraps"
+      }
+    ]
+  },
+  {
     "id": "2026-W48",
     "week_of": "November 28, 2026",
     "title": "Week of November 28, 2026",
