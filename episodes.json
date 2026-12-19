@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-W51",
+    "week_of": "December 19, 2026",
+    "title": "Week of December 19, 2026",
+    "pub_date": "Sat, 19 Dec 2026 14:00:00 +0000",
+    "description": "BENDY: Good morning, it's Saturday, the coffee's hot, and we've got six dinners mapped out for you.\n\nBUB: Six dinners, one takeout night, and a fridge that finally makes sense.\n\nBENDY: Sunday is Traeger Smokey Garlic Ginger Chicken Thighs with Roasted Parsnips and Carrots. I've got parsnips and carrots coming out of cold storage right now, and they get sweet and caramelized next to that smoky chicken.\n\nBUB: Kids will go for the chicken. The parsnips, they'll poke at first. Tell them it's a white carrot and move on with your life.\n\nBENDY: Monday is Slow Cooker BBQ Chicken Lettuce Wraps with Cabbage Slaw.\n\nBUB: Lettuce wraps are a build-your-own, and that's the whole trick. Kid gets chicken and slaw, no sauce, eats it with a fork if the lettuce falls apart. Everyone wins.\n\nBENDY: Tuesday is Greek Chicken and Chickpea Sheet Pan Salad.\n\nBUB: Chickpeas are hit or miss, so serve them on the side of the plate. No one has to negotiate.\n\nBENDY: Wednesday is Leftover BBQ Chicken Tortilla Soup. That's Monday's chicken doing double duty.\n\nBENDY: Thursday is One Pan Italian Sausage and Cabbage Skillet.\n\nBUB: Cabbage is cheap and sweet when it's cooked down. Kids who like sausage will eat this.\n\nBENDY: Friday is Zoodles with Turkey Meatballs and Cilantro Avocado Sauce.\n\nBUB: And Saturday is takeout. We're not cooking. That's the rule.\n\nBENDY: Here's how the week holds together. Monday's slow cooker chicken is deliberate — it makes Monday dinner and Wednesday's soup, so you cook once and eat twice. Garlic, ginger, and cabbage all show up on more than one night, so buy them once. Monday and Wednesday are hands-off. Tuesday is fast. Thursday is one pan.\n\nBUB: Now, today. Move Sunday's chicken thighs from the freezer to the fridge this morning, and Monday's chicken too. That's it. Anything you're cooking Tuesday or later, pull it the day before you cook it. Thawing always happens in the fridge, never on the counter.\n\nBENDY: If you only remember one thing, make it Sunday's chicken. Get your grill to 375. Chicken thighs, bone-in, skin on, indirect heat, lid down, about 35 to 40 minutes, until the thickest part reads 175 in the middle. You want the skin crisp and the meat pulling away from the bone. The mistake is pulling them at 165 — thighs need to go past that or they'll taste tight and chewy. And give the parsnips and carrots a head start in a hot oven, because they take longer than you think.\n\nBUB: For the kids, pull a thigh off the bone and slice it. The garlic-ginger marinade is mild, nothing spicy. Tell them the crispy skin is the best part, because it is.\n\nBENDY: When the week's done, sit down and rank these dinners — best to worst, no ties, let the kids argue their case. That ranking is how we plan next week.\n\nBUB: Just call your brother.",
+    "bytes": 1398534,
+    "duration": 174,
+    "meals": [
+      {
+        "day": "Sunday",
+        "name": "Traeger Smokey Garlic Ginger Chicken Thighs with Roasted Parsnips and Carrots"
+      },
+      {
+        "day": "Monday",
+        "name": "Slow Cooker BBQ Chicken Lettuce Wraps with Cabbage Slaw"
+      },
+      {
+        "day": "Tuesday",
+        "name": "Greek Chicken and Chickpea Sheet Pan Salad"
+      },
+      {
+        "day": "Wednesday",
+        "name": "Leftover BBQ Chicken Tortilla Soup"
+      },
+      {
+        "day": "Thursday",
+        "name": "One Pan Italian Sausage and Cabbage Skillet"
+      },
+      {
+        "day": "Friday",
+        "name": "Zoodles with Turkey Meatballs and Cilantro Avocado Sauce"
+      }
+    ]
+  },
+  {
     "id": "2026-W50",
     "week_of": "December 13, 2026",
     "title": "Week of December 13, 2026",
