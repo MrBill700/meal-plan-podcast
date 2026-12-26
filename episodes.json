@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-W52",
+    "week_of": "December 26, 2026",
+    "title": "Week of December 26, 2026",
+    "pub_date": "Sat, 26 Dec 2026 14:00:00 +0000",
+    "description": "BENDY: Good morning, and welcome back to Family Dinner Plan, where we figure out the week before it figures out us.\n\nBUB: Six dinners, one takeout night, and a plan that actually holds up by Thursday.\n\nBENDY: Let's walk it. Sunday, Traeger Herb & Garlic Butterflied Chicken with Roasted Winter Vegetables.\n\nBUB: Kids see a whole butterflied bird come off the grill and suddenly everyone's hungry. Roasted carrots and parsnips go sweet in the oven.\n\nBENDY: Monday, Slow Cooker French Onion Braised Beef with Cauliflower Mash.\n\nBUB: Mash is the one thing my kids will ask for seconds of, so make extra.\n\nBENDY: Tuesday, Creamy Sun Dried Tomato Basil Chicken.\n\nBUB: Cream sauce night is a yes in our house as long as the basil goes on at the end, not cooked in.\n\nBENDY: Wednesday, Crispy Bean Beef Taquitos with Avocado Cream.\n\nBUB: Rolled tortillas, crispy edges, something to dip. That's a crowd-pleaser.\n\nBENDY: Thursday, Beef Meatball Soup with Kale and Carrots.\n\nBUB: Kale holds up in soup, and the meatballs make it feel like a meal, not a bowl of broth.\n\nBENDY: Friday, Slow Cooker Honey Sesame Chicken with Broccoli and Cauliflower Rice.\n\nBUB: Sweet, sticky, and the kids can build their own plate.\n\nBENDY: Saturday, takeout. Somebody else cooks, and I'm not mad about it.\n\nBUB: Now the logic. Monday's braised beef and Friday's honey sesame chicken are both hands-off, so those are your two slow cooker nights. The chicken on Sunday is the one Traeger cook, and the leftovers carry into lunches.\n\nBENDY: Here's the shopping win: buy a big bag of carrots and a couple heads of cauliflower once. Carrots go into Sunday's roast, Thursday's soup, and Friday's broccoli-cauliflower mix. Cauliflower does Monday's mash and Friday's rice.\n\nBUB: And what can you do today, Saturday, before the week starts? Get your freezer sorted.\n\nBENDY: Right. The chicken for Sunday's Traeger cook and the beef for Monday need to move to the fridge today. That's it — fridge thawing takes about a full day even for a pound of chicken, so today covers both. Everything else can stay put until the day before.\n\nBUB: Now the one thing that matters most this week: that butterflied chicken on Sunday.\n\nBENDY: I spatchcock it — cut out the backbone, press it flat. A whole chicken that's flat cooks evenly instead of drying out the breasts while the thighs catch up. Set your Traeger to 375, cook it skin-side up for about 45 to 55 minutes. You're looking for 165 in the thigh and a breast that reads 160 after it rests. The skin should look deep gold and pull tight. If you skip the flattening, the breast hits temp twenty minutes before the dark meat and you end up with a dry bird.\n\nBUB: For the kids, I pull the breast meat off early and slice it plain, no sauce, no herbs on top. The drumsticks stay sauced. And give them a job — they can toss the vegetables in oil and salt before they go in. Kids eat what they helped make.\n\nBENDY: That's the week. Six dinners, done.\n\nBUB: And once the week is over, rank them. We want to know what won.\n\nBENDY: Just call your brother.",
+    "bytes": 1598109,
+    "duration": 199,
+    "meals": [
+      {
+        "day": "Sunday",
+        "name": "Traeger Herb & Garlic Butterflied Chicken with Roasted Winter Vegetables"
+      },
+      {
+        "day": "Monday",
+        "name": "Slow Cooker French Onion Braised Beef with Cauliflower Mash"
+      },
+      {
+        "day": "Tuesday",
+        "name": "Creamy Sun Dried Tomato Basil Chicken"
+      },
+      {
+        "day": "Wednesday",
+        "name": "Crispy Bean Beef Taquitos with Avocado Cream"
+      },
+      {
+        "day": "Thursday",
+        "name": "Beef Meatball Soup with Kale and Carrots"
+      },
+      {
+        "day": "Friday",
+        "name": "Slow Cooker Honey Sesame Chicken with Broccoli and Cauliflower Rice"
+      }
+    ]
+  },
+  {
     "id": "2026-W51",
     "week_of": "December 19, 2026",
     "title": "Week of December 19, 2026",
